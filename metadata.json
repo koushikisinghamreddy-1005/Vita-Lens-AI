@@ -1,0 +1,6 @@
+{
+  "name": "VitaLens v2",
+  "description": "Smart AI-powered meal analysis, nutrition tracking, and Indian meal planning.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
